@@ -1,0 +1,46 @@
+# outline.yaml サンプル（2022年申請書ベース）
+# PRICC_2022_ResearchProposal_YuichiShiraishi.docx から抽出
+
+title: ゲノム医療と創薬に資するスプライスサイト生成変異の探索基盤の開発
+title_en: Splice-site creating variant identification platform for genomic medicine and drug discovery
+
+summary: |
+  スプライシング異常変異は疾患関連変異の15-60%を占める重要クラス。
+  代表者はIRAVNet開発、23万検体解析、IRAV DB公開などの実績あり。
+  本研究ではスプライスサイト生成変異のデータベース化と核酸医薬への応用を目指す。
+
+background:
+  - スプライシング異常変異は疾患の15-60%を占めるが予測・DB化が不十分
+  - 代表者はIRAVNet開発、23万検体解析でIRAV DB公開済み
+  - スプライスサイト生成変異は候補領域が広く同定困難
+  - 核酸医薬によるスプライシング調整治療が注目（分担者はRAS Q61で実績）
+
+objectives:
+  - スプライスサイト生成変異のスクリーニング基盤開発
+  - 発がん性変異の系統的抽出とデータベース構築
+  - CRISPRゲノム編集による機能解析
+  - 核酸医薬による創薬有効性の評価
+
+methods:
+  item1:
+    name: スプライスサイト生成変異のスクリーニング・データベース化
+    description: 30,000変異に追加スクリーニング、発がん性予測、統合アノテーション、DB公開
+    milestones:
+      - 発がん性変異の抽出アルゴリズム開発
+      - 変異の全体像解明（Alu配列との関係等）
+      - データベース構築・公開
+      - 新規データによるリスト拡充
+
+  item2:
+    name: 機能解析と核酸医薬による検証
+    description: mini-geneアッセイ・CRISPRゲノム編集で変異検証、核酸医薬でスプライシング制御
+    milestones:
+      - mini-geneアッセイでスプライシング評価
+      - ゲノム編集細胞モデル構築
+      - 発がん性の機能評価
+      - 核酸医薬設計・効果検証
+
+expected_outcomes:
+  - スプライスサイト生成変異の包括的データベース
+  - 意義不明変異の機能解明（がん・難病分野）
+  - 核酸医薬（N-of-1 drug）の創薬基盤
